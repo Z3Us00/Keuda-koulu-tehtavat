@@ -1,11 +1,13 @@
 const msg = document.querySelector('#statusMsg');
 const nextBtn = document.querySelector('.next');
 const prevBtn = document.querySelector('.previous');
+const container = document.createElement('section');
+const pageNumber = document.querySelector('#pageNumber');
+
 let current = 1;
 const params = new URLSearchParams({
     page: current,
-    limit: 2,
-    results: 10,
+    results: 5,
     seed: "abc"
 });
 
@@ -25,21 +27,23 @@ async function getData(){
         resetStatus();
     }
 }
-async function modelData() {
+
+// Make it replace existing elements with new ones, instead of adding to the existing list. DONE
+// Get 5 NEW users each time.
+
+async function renderData(){
+    container.replaceChildren();
+
     const data = await getData();
     const userData = data.results.map(user => ({
         name: `${user.name.first} ${user.name.last}`,
         email: user.email,
         city: `${user.location.city}`
     }));
-    return userData;
-}
 
-async function renderData(){
-    const container = document.createElement('section');
-    const users = await modelData();
     const msg = document.createElement('p');
-    if(users.length === 0){
+
+    if(userData.length === 0){
         msg.textContent = "Ei tuloksia"
 
         container.replaceChildren();
@@ -48,7 +52,7 @@ async function renderData(){
     msg.textContent = "";
     
     document.body.append(container);
-    for(const user of users){
+    for(const user of userData){
         const card = document.createElement('article');
         const name = document.createElement('h1');
         const email = document.createElement('p');
@@ -62,6 +66,7 @@ async function renderData(){
         container.append(card);
     }
 }
+
 updateBtn();
 renderData();
 
@@ -71,15 +76,18 @@ function updateBtn(){
     }
     else if(current > 1){
         prevBtn.disabled = false; }
+    pageNumber.textContent = current;
 }
 nextBtn.addEventListener("click", () => {
     current++;
     updateBtn();
+    renderData();
 });
 
 prevBtn.addEventListener("click", () => {
     current--;
     updateBtn();
+    renderData();
 });
 
 function setStatus(message){
