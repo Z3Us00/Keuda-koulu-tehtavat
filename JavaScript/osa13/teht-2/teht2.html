@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="teht2.js" defer></script>
+</head>
+<body>
+    <label for="search">Etsi puhelimia: </label>
+    <input type="text" id="search">
+    
+    <select name="sort" id="sort">
+        <option name="filter" value="Price">Price</option>
+        <option name="filter" value="Name (a-z)">Alphabetical</option>
+    </select>
+    
+    <section id="container"></section>
+    <style>
+        article{
+            padding: 1rem;
+            margin: 1rem;
+            border-radius: 1rem;
+            background-color: rgb(230, 241, 245);
+            width: fit-content;
+        }
+    </style>
+</body>
+</html>

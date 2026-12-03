@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script></script>
+</head>
+<body>
+    <form action="" id="form">
+        <label for="nimi">Nimi</label>
+        <input type="text" id="nimi" name="nimi" placeholder="eg. ErkkiKokkola">
+
+        <label for="salasana">Salasana</label>
+        <input type="text" id="salasana" name="salasana" required>
+
+        <label for="radio">radio 1</label>
+        <input type="radio" id="radio" name="radio" value="1" selected>
+        <input type="radio" id="radio" name="radio" value="2">
+        <input type="radio" id="radio" name="radio" value="3">
+        
+        <label for="radio">Checkbox 1</label>
+        <input type="checkbox" id="checkbox" name="check" value="1" selected>
+        <input type="checkbox" id="checkbox" name="check" value="2">
+        <input type="checkbox" id="checkbox" name="check" value="3">
+
+        <label for="fruit">Select 1</label>
+        <select name="fruit" id="vaihtoehto">
+            <option value="1" selected>1</option>
+            <option value="2">2</option>
+            <option value="3">3</option>
+        </select>
+
+        <label for="palaute">Palaute</label>
+        <textarea name="palaute" id="palaute" placeholder="Kirjoita tähän palaute teksti..."></textarea>
+        <button id="tyhjennä">Tyhjennä</button>
+        <button id="lähetä">Lähetä</button>
+    </form>
+</body>
+</html>

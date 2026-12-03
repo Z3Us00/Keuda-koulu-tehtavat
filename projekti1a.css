@@ -1,0 +1,55 @@
+body    {
+    background-color: grey;
+}
+
+input   {
+    background-color: white;
+    width: 70%;
+}
+
+input:focus-visible {
+    background-color: yellow;
+}
+
+label   {
+    font-weight: bold;
+}
+
+#form   {
+    display: grid;
+    background-color: white;
+    width: 18rem;
+    height: 40rem;
+    padding: 0.4rem;
+}
+
+#nimi
+
+#salasana
+
+#radio:focus-visible {
+    background-color: yellow;
+}
+
+#check:focus-visible {
+    background-color: yellow;
+}
+
+
+#dropbox:focus-visible    {
+    background-color: yellow;
+}
+
+#palaute    {
+    width: 60%;
+}
+
+#palaute:focus-visible {
+    background-color: yellow;
+}
+
+#tyhjenna {
+    margin-bottom: 1rem;
+}
+
+#lähetä

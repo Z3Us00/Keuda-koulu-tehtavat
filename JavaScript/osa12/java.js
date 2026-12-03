@@ -1,5 +1,6 @@
 // 1.
-const apiURL = 'https://dummyjson.com/users';
+const apiURL = 'https://dummyjson.com/users?nanma';
+const list = document.querySelector('#kayttajat');
 
 async function getUsers(apiURL){
     try{
@@ -13,8 +14,6 @@ async function getUsers(apiURL){
         console.log("Failed at:", error);
     }
 }
-
-const list = document.querySelector('#kayttajat');
 
 async function appendUsers(){
     const data = await getUsers(apiURL);

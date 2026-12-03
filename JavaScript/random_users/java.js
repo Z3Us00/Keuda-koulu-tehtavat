@@ -1,5 +1,4 @@
 const kortit = document.querySelector('#kortit');
-
 $.ajax({
     url: 'https://randomuser.me/api/?results=50&gender=female&nat=fi',
     dataType: 'json',
