@@ -40,7 +40,6 @@ async function renderData(){
         email: user.email,
         city: `${user.location.city}`
     }));
-
     const msg = document.createElement('p');
 
     if(userData.length === 0){
