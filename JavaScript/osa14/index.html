@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="java.js" defer></script>
+</head>
+<body>
+    <button id="theme">Toggle theme</button>
+
+    <style>
+        body {
+            background-color: var(--bg-color);
+            color: var(--text-color);
+        }
+        :root{
+            --bg-color: #d6d6d6;
+            --tx-color: #292727;
+        }
+        [data-theme="dark"]{
+            --bg-color: #292727;
+            --tx-color: #d6d6d6;   
+        }
+    </style>
+</body>
+</html>
